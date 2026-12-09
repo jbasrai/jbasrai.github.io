@@ -1,5 +1,16 @@
 # Xavier's Mailbox
 
+## Dec. 8
+### Silver Bells
+- Review melody to the chorus of the song
+- "Silver bells" (3,4,5)
+- "Silver bells" (6,7,1)
+- "It's Christmastime in the city" (7, 7, 1, 2, 1, 7, 1, 5)
+- "Ring-a-ling" (3,4,5)
+- "Hear them sing" (6,7,1)
+- "Soon it will be Christmas day" (7, 7, 1, 2, 1, 7, 1)
+
+
 ## September 27
 ### Jingle Bells
 - [backing track](./jingle backing.mp3)
