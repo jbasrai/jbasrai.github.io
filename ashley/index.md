@@ -1,5 +1,37 @@
 # Ashley's Mailbox
 
+## Dec. 18
+### Songs
+#### Repertoire
+- What Child Is This
+- The Entertainer
+- Merry Christmas Mr. Lawrence
+- Guren no Yumiya
+- Shinunoga E-Wa
+
+#### Ongoing
+- Kiri Ga Naikara
+- Sonatina #3, Movement 3: Allegro
+- L’Amour Impitoyable
+
+#### Future ideas
+- Stranger Than Heaven
+- Fall In Love (Suiet)
+
+### L'Amour Impitoyable
+- Review D Major and D minor scales
+- Review chord voicings for D major and Bb major (keep D on the bottom of both chords)
+- Practice improvising over these 2 chords --- start with just 1 note per chord
+- Learn melody to song and play over these chords
+
+### Kiri Ga Naikara
+- We focused on playing the chords in the chorus
+- Be solid at playing just the chord roots
+- Then build the rest of the chord on top
+- Can subtract notes from the chord when playing in lower register
+
+
+
 ## Sep 25
 ### Sonatina #3
 - [Clementi Sonatinas](./clementi.pdf)
